@@ -33,11 +33,15 @@ tfidf_vectorizer = joblib.load(TFIDF_PATH)
 label_encoder = joblib.load(LABEL_ENCODER_PATH)
 
 
-bert_tokenizer = AutoTokenizer.from_pretrained(BERT_MODEL_PATH)
+
+bert_tokenizer = AutoTokenizer.from_pretrained(
+    "sonam21/customer-support-distilbert"
+)
 
 bert_model = AutoModelForSequenceClassification.from_pretrained(
-    BERT_MODEL_PATH
+    "sonam21/customer-support-distilbert"
 )
+
 
 bert_model.eval()
 
