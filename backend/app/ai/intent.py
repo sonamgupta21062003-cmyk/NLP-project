@@ -35,9 +35,8 @@ label_encoder = joblib.load(LABEL_ENCODER_PATH)
 
 
 bert_tokenizer = AutoTokenizer.from_pretrained(
-    "sonam21/customer-support-distilbert"
+    "distilbert/distilbert-base-uncased"
 )
-
 bert_model = AutoModelForSequenceClassification.from_pretrained(
     "sonam21/customer-support-distilbert"
 )
